@@ -6,7 +6,13 @@ Made by Mackie Taherian for Algorithmic Computer Music (CPSC 431) at Yale Univer
 
 [![The map, with letters for rocks, trees, ponds and a bird](docs/screenshot.jpg)](docs/demo.mp4)
 
-**[Watch the 48-second demo with sound](docs/demo.mp4)**
+**48-second demo, with sound:**
+
+
+
+https://github.com/user-attachments/assets/cc1c7ebe-fddd-444c-b259-f252c920f428
+
+
 
 ## What's on the map
 
